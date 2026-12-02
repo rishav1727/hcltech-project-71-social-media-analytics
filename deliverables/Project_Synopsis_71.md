@@ -13,6 +13,7 @@
 | **Roll Number** | 2300320130196 |
 | **College / Campus** | ABES Engineering College |
 | **Mentor Name** | Shaily Gaur (gaur-shaily@hcltech.com) |
+| **GitHub Repository** | https://github.com/rishav1727/hcltech-project-71-social-media-analytics |
 | **Submission Date** | November 2026 |
 
 ---
@@ -102,7 +103,7 @@ We designed and implemented a production-grade **Social Media Analytics Dashboar
 ### 6. Key Results & Metrics
 - **Metric 1 (Sentiment Classification Balance):** 54.3% Positive, 30.2% Neutral, 15.5% Negative (aligned with target 55/30/15 distribution).
 - **Metric 2 (Scraping & Ingestion Throughput):** Mean execution runtime of **1.25 seconds per 50 records** with automatic DOM parsing.
-- **Metric 3 (Correlation Index):** High correlation ($r = 0.74$) observed between post likes and repost virality.
+- **Metric 3 (Correlation Index):** High Pearson correlation ($r = 0.8068$) observed between post likes and repost virality.
 - **Business Value Achieved:** Enables real-time brand mention tracking, proactive PR risk identification, and influencer ROI benchmarking without enterprise software costs.
 
 ---

@@ -1,5 +1,7 @@
 # 06_Social_Media_Analytics_Dashboard_with_Python_Scrap
 
+**GitHub Repository:** https://github.com/rishav1727/hcltech-project-71-social-media-analytics
+
 A modern, full-stack **Social Media Analytics Platform** featuring automated **Python Web Scraping**, **NLP Sentiment & Emotion Analysis**, interactive **Chart.js Visualizations**, and standardized **Dataset Export** with a complete **Data Dictionary**.
 
 ---

@@ -11,6 +11,7 @@
 - **Institution:** ABES Engineering College / HCLTech Career Shaper Campus
 - **Mentor:** Shaily Gaur (HCLTech Programme Mentor)
 - **Domain:** Full Stack / Python Development
+- **GitHub Repository:** https://github.com/rishav1727/hcltech-project-71-social-media-analytics
 - **Submission Date:** November 2026
 
 ---
@@ -174,18 +175,18 @@ This mirrors real-world social media dynamics and satisfies the 55% / 30% / 15% 
 ### 7.1 Statistical Summary Table
 | Metric | User Followers | Likes | Shares | Sentiment Score |
 |---|---|---|---|---|
-| **Mean** | 498,421 | 3,769.0 | 884.8 | +0.215 |
-| **Standard Deviation**| 288,140 | 6,420.5 | 1,480.2 | 0.482 |
-| **Minimum** | 4,500 | 25 | 5 | -0.995 |
-| **25th Percentile (Q1)**| 249,100 | 1,240 | 280 | -0.180 |
-| **Median (Q2)** | 499,800 | 2,490 | 580 | +0.240 |
-| **75th Percentile (Q3)**| 748,900 | 4,110 | 890 | +0.650 |
-| **Maximum** | 999,900 | 64,678 | 17,708 | +0.994 |
+| **Mean** | 503,946.6 | 3,769.0 | 884.8 | +0.215 |
+| **Standard Deviation**| 287,571.8 | 7,299.8 | 2,143.3 | 0.460 |
+| **Minimum** | 4,506 | 26 | 5 | -0.995 |
+| **25th Percentile (Q1)**| 251,866 | 1,314.8 | 264.0 | -0.035 |
+| **Median (Q2)** | 499,489 | 2,571.0 | 524.5 | +0.171 |
+| **75th Percentile (Q3)**| 752,939 | 3,841.3 | 782.0 | +0.597 |
+| **Maximum** | 999,827 | 64,678 | 17,708 | +0.994 |
 
 ### 7.2 Core Analytical Insights
-1. **Platform Neutrality:** Content distribution is well-balanced across LinkedIn (25.3%), Reddit (25.2%), Instagram (25.2%), and Twitter (24.3%).
-2. **Engagement Correlation:** Strong positive correlation ($r = 0.74$) exists between likes and shares, indicating that highly liked posts consistently trigger reposts.
-3. **Topic Virality:** Posts tagged with `#AI` and `#Startup` generated the highest average engagement rates (4.8% and 4.2% respectively).
+1. **Platform Distribution:** Content distribution is well-balanced across LinkedIn (1,265 posts / 25.3%), Reddit (1,260 posts / 25.2%), Instagram (1,258 posts / 25.2%), and Twitter (1,217 posts / 24.3%).
+2. **Engagement Correlation:** Strong positive Pearson correlation ($r = 0.8068$) exists between likes and shares, indicating that highly liked posts consistently trigger reposts.
+3. **Topic Virality:** Posts tagged with `Finance` and `Startup` generated the highest mean engagement rates (3.09% and 2.73% respectively, against an overall mean of 2.54%), while `Politics` recorded the highest mean likes per post (4,102.5).
 
 ---
 
