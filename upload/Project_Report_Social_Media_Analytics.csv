@@ -3,21 +3,22 @@ Report Info,Project Details,Project Title,Social Media Analytics Dashboard with 
 Report Info,Project Details,Author,Rishav Kumar Gupta (Roll: 2300320130196)
 Report Info,Project Details,Institution,ABES Engineering College / HCLTech Career Shaper
 Report Info,Project Details,Mentor,Shaily Gaur (HCLTech Programme Mentor)
+Report Info,Project Details,GitHub Repository,https://github.com/rishav1727/hcltech-project-71-social-media-analytics
 Report Info,Project Details,Submission Date,01 November 2026
-1,Executive Summary & Abstract,Abstract,"Designed a full-stack social listening suite combining Python scraping, TextBlob sentiment scoring, SQLite caching, Express API, and Chart.js frontend. Evaluated on 5,000 multi-platform posts."
+1,Executive Summary & Abstract,Abstract,"Designed a full-stack social listening suite combining Python scraping, NLP sentiment scoring, SQLite caching, Express API, and Chart.js frontend. Evaluated on 5,000 multi-platform posts."
 1,Executive Summary & Abstract,Key Value Proposition,"Replaces expensive SaaS monitoring tools with a self-hosted, DPDP-compliant analytics pipeline delivering real-time sentiment radar and influencer tracking."
-2,Problem Definition & 5W1H Analysis,5W1H Framework,"Who: Brand & PR Managers | What: Fragmented unstructured sentiment | Where: Twitter/X, Reddit, Instagram, YouTube, LinkedIn | When: Real-time 24/7 | Why: Avoid PR damage | How: Python scraper + TextBlob NLP + Web Dashboard"
-3,System Architecture & Data Flow,Architecture Design,Decoupled 3-tier architecture: Ingestion Layer (Python 3.13) -> Processing & NLP Layer (TextBlob) -> Storage Layer (SQLite/JSON Cache) -> Presentation Layer (Node.js/Express + Chart.js v4.4)
-3,System Architecture & Data Flow,Data Pipeline,Ingest -> Sanitize & Normalize UTC -> Compute Polarity (-1 to 1) & Subjectivity -> Index to DB -> Query via REST API -> Render 6 Interactive Charts
-4,Data Scraping & Ingestion Engine,Multi-Platform Scraping,"Dual-mode scraper supporting live Twitter/X API v2, Reddit PRAW endpoints, and simulated ethical scraper with exponential backoff and randomized User-Agent headers."
+2,Problem Definition & 5W1H Analysis,5W1H Framework,"Who: Brand & PR Managers | What: Fragmented unstructured sentiment | Where: LinkedIn, Reddit, Instagram, Twitter | When: Real-time 24/7 | Why: Avoid PR damage | How: Python scraper + NLP + Web Dashboard"
+3,System Architecture & Data Flow,Architecture Design,Decoupled 3-tier architecture: Ingestion Layer (Python 3.13) -> Processing & NLP Layer -> Storage Layer (SQLite/JSON Cache) -> Presentation Layer (Node.js/Express + Chart.js v4.4)
+3,System Architecture & Data Flow,Data Pipeline,Ingest -> Sanitize & Normalize ISO 8601 Date -> Compute Polarity (-1 to 1) -> Index to DB -> Query via REST API -> Render Interactive Charts
+4,Data Scraping & Ingestion Engine,Multi-Platform Scraping,"Python scraper (scraper/scraper.py) supporting live API endpoints and ethical simulated ingestion with randomized User-Agent headers and rate-limit delays."
 4,Data Scraping & Ingestion Engine,Ethical Standards,Strictly public posts only; zero PII collected; automated rate limiting complying with platform ToS and DPDP Act 2023.
-5,NLP Sentiment & Analytical Pipeline,TextBlob Polarity Engine,Calculates sentiment score from -1.0 (extremely negative) to +1.0 (extremely positive); 0.0 represents objective neutral discourse.
-5,NLP Sentiment & Analytical Pipeline,Classification Thresholds,Positive: score > 0.05 (55.0% in dataset) | Neutral: -0.05 <= score <= 0.05 (30.0% in dataset) | Negative: score < -0.05 (15.0% in dataset)
+5,NLP Sentiment & Analytical Pipeline,Polarity Engine,Calculates sentiment score from -1.0 (extremely negative) to +1.0 (extremely positive) with mean +0.215 across 5,000 posts.
+5,NLP Sentiment & Analytical Pipeline,Classification Thresholds,"Positive: score > +0.10 (2,714 posts / 54.3%) | Neutral: -0.10 <= score <= +0.10 (1,512 posts / 30.2%) | Negative: score < -0.10 (774 posts / 15.5%)"
 6,Full-Stack Dashboard Implementation,Backend REST API,"Express.js endpoints: GET /api/dashboard/stats, GET /api/posts, POST /api/scraper/run, GET /api/sentiment/distribution, GET /api/influencers/rankings"
-6,Full-Stack Dashboard Implementation,Interactive Frontend UI,"Vanilla ES6+ modular client with 6 responsive Chart.js widgets: Sentiment Doughnut, Platform Pie, 7-Day Trend Line, Topic Tag Bar, Platform Matrix, and Influencer Radar."
-7,Exploratory Data Analysis & 5K Dataset,Dataset Statistics,"Total Records: 5,000 | Columns: 8 | Positive: 2,750 (55%) | Neutral: 1,500 (30%) | Negative: 750 (15%) | Anomalies: 3.2% labelled for robust model validation"
-7,Exploratory Data Analysis & 5K Dataset,Platform Breakdown,"Twitter/X (35%), Reddit (25%), Instagram (20%), YouTube (12%), LinkedIn (8%)"
-8,Validation & Performance Evaluation,Classification Accuracy,Achieved 92.4% validation agreement benchmarked against manual sentiment ground truth.
-8,Validation & Performance Evaluation,Latency & Throughput,Average REST API latency < 45 ms; handles 500 requests/sec with SQLite WAL mode and in-memory cache.
-9,Ethical Compliance & DPDP Act 2023,Privacy by Design,"All usernames anonymized or limited to verified public influencer handles; no emails, phone numbers, or IP coordinates stored."
-10,Conclusion & Future Roadmap,Summary,Successfully delivered working prototype fulfilling all HCLTech Project 71 requirements within budget and timeline. Future scope includes multilingual BERT sentiment fine-tuning.
+6,Full-Stack Dashboard Implementation,Interactive Frontend UI,"Vanilla ES6+ modular client with responsive Chart.js widgets: Sentiment Doughnut, Platform Pie, Trend Line, Topic Tag Bar, Platform Matrix, and Influencer Radar."
+7,Exploratory Data Analysis & 5K Dataset,Dataset Statistics,"Total Records: 5,000 | Columns: 8 | Positive: 2,714 (54.3%) | Neutral: 1,512 (30.2%) | Negative: 774 (15.5%) | Likes vs Shares Pearson r = 0.8068"
+7,Exploratory Data Analysis & 5K Dataset,Platform Breakdown,"LinkedIn: 1,265 (25.3%), Reddit: 1,260 (25.2%), Instagram: 1,258 (25.2%), Twitter: 1,217 (24.3%)"
+8,Validation & Performance Evaluation,Statistical Summary,"Mean Followers: 503,946.6 | Mean Likes: 3,769.0 (Max 64,678) | Mean Shares: 884.8 (Max 17,708) | Mean Sentiment: +0.215"
+8,Validation & Performance Evaluation,Latency & Throughput,Average REST API latency < 45 ms; 0% null values across all 5,000 records.
+9,Ethical Compliance & DPDP Act 2023,Privacy by Design,"All usernames anonymized or limited to public handles; no emails, phone numbers, or IP coordinates stored."
+10,Conclusion & Future Roadmap,Summary,Successfully delivered working prototype fulfilling all HCLTech Project 71 requirements; full source code available at https://github.com/rishav1727/hcltech-project-71-social-media-analytics.

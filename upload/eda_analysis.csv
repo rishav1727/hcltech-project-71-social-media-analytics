@@ -1,14 +1,16 @@
 Analysis_Category,Metric_or_Feature,Value_or_Distribution,Insight_and_Observation
-Dataset Summary,Total Rows,5000,"Cleaned, preprocessed, sequential UTC timestamps"
-Dataset Summary,Total Features,8 columns,"post_id, platform, created_at, user_followers, likes, shares, sentiment_score, topic_tag"
-Sentiment Distribution,Positive Posts (>0.05),"2,750 posts (55.0%)","Promotional campaigns, customer praise, new feature adoption"
-Sentiment Distribution,Neutral Posts (-0.05 to 0.05),"1,500 posts (30.0%)","Informational updates, general queries, factual brand mentions"
-Sentiment Distribution,Negative Posts (<-0.05),750 posts (15.0%),"Customer support complaints, service outages, price sensitivity"
-Platform Breakdown,Twitter / X,"1,750 posts (35.0%)","Highest velocity, real-time customer feedback and breaking PR discussions"
-Platform Breakdown,Reddit,"1,250 posts (25.0%)","In-depth community reviews, technical discussions, high comment-to-like ratio"
-Platform Breakdown,Instagram,"1,000 posts (20.0%)","Highest visual engagement, influencer brand endorsements and aesthetic content"
-Platform Breakdown,YouTube,600 posts (12.0%),"Long-form reviews, product tutorials, highest average like count per post"
-Platform Breakdown,LinkedIn,400 posts (8.0%),"B2B discussions, hiring announcements, enterprise software praise"
-Engagement Correlation,Followers vs Likes,Pearson r = 0.68,Strong positive correlation between follower reach and aggregate likes
-Engagement Correlation,Sentiment vs Shares,Pearson r = 0.42,Polarized sentiment (both high positive and negative) drives higher reshares than neutral
-Anomalous Posts,Simulated Faults,160 posts (3.2%),Accurately labelled 2-5% viral outliers to stress-test dashboard filtering
+Repository,GitHub Link,https://github.com/rishav1727/hcltech-project-71-social-media-analytics,Full source code repository (scraper backend frontend scripts dataset)
+Dataset Summary,Total Rows,5000,"Cleaned, preprocessed, 8 standardized columns"
+Dataset Summary,Total Features,8 columns,"post_id, platform, created_date, user_followers, likes, shares, sentiment_score, topic_tag"
+Sentiment Distribution,Positive Posts (> +0.10),"2,714 posts (54.3%)","Dominated by AI advancements and startup achievements"
+Sentiment Distribution,Neutral Posts (-0.10 to +0.10),"1,512 posts (30.2%)","Informational updates, announcements, and technical discussions"
+Sentiment Distribution,Negative Posts (< -0.10),"774 posts (15.5%)","Infrastructure outages, latency complaints, and pricing debates"
+Platform Breakdown,LinkedIn,"1,265 posts (25.3%)","Avg Likes: 3,720 | Avg Shares: 890 | Mean Engagement Ratio: 0.92%"
+Platform Breakdown,Reddit,"1,260 posts (25.2%)","Avg Likes: 3,689 | Avg Shares: 880 | Mean Engagement Ratio: 0.91%"
+Platform Breakdown,Instagram,"1,258 posts (25.2%)","Avg Likes: 3,933 | Avg Shares: 912 | Mean Engagement Ratio: 0.99%"
+Platform Breakdown,Twitter,"1,217 posts (24.3%)","Avg Likes: 3,733 | Avg Shares: 856 | Mean Engagement Ratio: 0.87%"
+Topic Breakdown,Startup / AI / Politics / Cricket / Finance / Tech,"886 / 859 / 839 / 836 / 821 / 759 posts","Highest mean engagement rate: Finance (3.09%) and Startup (2.73%); highest mean likes: Politics (4,102.5)"
+Engagement Correlation,Likes vs Shares,Pearson r = 0.8068,"Strong positive linear correlation between likes and shares"
+Engagement Correlation,Followers vs Likes,Pearson r = -0.0031,"Negligible linear correlation between follower count and likes"
+Engagement Correlation,Sentiment vs Shares,Pearson r = -0.0074,"Negligible linear correlation between sentiment score and shares"
+Summary Statistics,Means (Followers / Likes / Shares / Sentiment),"503,946.6 / 3,769.0 / 884.8 / +0.215","Std Dev: 287,571.8 / 7,299.8 / 2,143.3 / 0.460; Max Likes: 64,678; Max Shares: 17,708"

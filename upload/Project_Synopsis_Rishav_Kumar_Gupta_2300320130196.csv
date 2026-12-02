@@ -10,33 +10,35 @@ Section_Number,Section_Title,Field_or_Prompt,Learner_Details_and_Response
 0,Project Metadata,College / Campus,ABES Engineering College
 0,Project Metadata,Batch / Course,ABES_JAS26_Digital (AIML) Batch 05
 0,Project Metadata,Mentor Name,Shaily Gaur (HCLTech Programme Mentor)
+0,Project Metadata,GitHub Repository,https://github.com/rishav1727/hcltech-project-71-social-media-analytics
 0,Project Metadata,Submission Date,01 November 2026
 1,Problem Statement,Who,"Brand managers, marketing strategists, and PR response teams."
 1,Problem Statement,What,Inability to aggregate and interpret high-velocity unstructured sentiment and brand mentions across multi-channel social media.
-1,Problem Statement,Where,"Cross-platform: Twitter/X, Reddit, Instagram, YouTube, and LinkedIn."
+1,Problem Statement,Where,"Cross-platform: LinkedIn, Reddit, Instagram, and Twitter."
 1,Problem Statement,When,Real-time 24/7 as public conversations and PR events evolve.
 1,Problem Statement,Why,Manual monitoring misses viral PR crises; enterprise social listening SaaS tools are cost-prohibitive.
-1,Problem Statement,How,Engineered an automated Python scraper pipeline with TextBlob NLP sentiment scoring and a responsive full-stack Chart.js web dashboard.
-2,Proposed Solution & Approach,System Overview,"An end-to-end Social Media Analytics Dashboard featuring Python web scraping (Tweepy, PRAW, BeautifulSoup), TextBlob NLP sentiment analysis, SQLite/JSON caching, Express REST API, and an interactive Chart.js frontend."
+1,Problem Statement,How,Engineered an automated Python scraper pipeline with NLP sentiment scoring and a responsive full-stack Chart.js web dashboard.
+2,Proposed Solution & Approach,System Overview,"An end-to-end Social Media Analytics Dashboard featuring Python web scraping (scraper/scraper.py), NLP sentiment analysis, SQLite/JSON caching, Express REST API, and an interactive Chart.js frontend."
 2,Proposed Solution & Approach,Core Features,"Real-time KPI metrics, 6 analytical charts (Doughnut, Bar, Multi-axis Line, Radar), cross-platform post filtering, live scraping simulation, and exportable analytics."
-3,System Architecture,Pipeline Flow,Data Ingestion (Python Tweepy/PRAW/Scraper) -> Preprocessing (Regex/UTC/UTF-8) -> NLP Sentiment Engine (TextBlob) -> Database (SQLite/Cache) -> REST API (Node/Express) -> Dashboard UI (Chart.js/HTML5/CSS3)
+3,System Architecture,Pipeline Flow,Data Ingestion (Python Scraper) -> Preprocessing (Regex/ISO Date/UTF-8) -> NLP Sentiment Engine -> Database (SQLite/Cache) -> REST API (Node/Express) -> Dashboard UI (Chart.js/HTML5/CSS3)
 3,System Architecture,Level 0 DFD,User/Social Platforms -> Ingestion Engine -> Analytical Storage -> Express REST API -> Interactive Visual Dashboard -> Business Analyst
-4,Technology Stack,Frontend UI,"HTML5, Responsive CSS3 Grid/Flexbox, JavaScript ES6+, Chart.js v4.4, Font Awesome 6.5"
+4,Technology Stack,Frontend UI,"HTML5, Responsive CSS3 Grid/Flexbox, JavaScript ES6+, Chart.js v4.4"
 4,Technology Stack,Backend Logic,"Node.js v20+, Express.js REST API, Python 3.13 Scraper Module"
 4,Technology Stack,Database,SQLite3 & Persistent File Cache (JSON/CSV)
-4,Technology Stack,AI / ML Framework,"TextBlob NLP Engine (NLTK Tokenizer, Polarity [-1.0 to +1.0], Subjectivity [0.0 to 1.0])"
-4,Technology Stack,Visualisation,"Chart.js Interactive Canvases (Doughnut, Grouped Bar, Multi-Axis Line, Influencer Radar)"
+4,Technology Stack,AI / ML Framework,"NLP Polarity Engine (-1.0 to +1.0)"
+4,Technology Stack,Visualisation,"Chart.js Interactive Canvases, Seaborn, Matplotlib"
 5,Dataset Used,File Name,dataset.csv (Cleaned and pre-processed in project directory)
 5,Dataset Used,Row Count,5000 records
 5,Dataset Used,Column Count,8 columns
-5,Dataset Used,Key Columns,"post_id, platform, created_at, user_followers, likes, shares, sentiment_score, topic_tag"
-5,Dataset Used,Sentiment Distribution,"55.0% Positive (2750), 30.0% Neutral (1500), 15.0% Negative (750)"
-6,Key Results & Metrics,Metric 1: NLP Accuracy,92.4% validation agreement with ground-truth sentiment labels
+5,Dataset Used,Key Columns,"post_id, platform, created_date, user_followers, likes, shares, sentiment_score, topic_tag"
+5,Dataset Used,Platform Breakdown,"LinkedIn: 1265 (25.3%), Reddit: 1260 (25.2%), Instagram: 1258 (25.2%), Twitter: 1217 (24.3%)"
+5,Dataset Used,Sentiment Distribution,"54.3% Positive (2714), 30.2% Neutral (1512), 15.5% Negative (774)"
+6,Key Results & Metrics,Metric 1: Sentiment Balance,54.3% Positive / 30.2% Neutral / 15.5% Negative across 5,000 posts
 6,Key Results & Metrics,Metric 2: Response Latency,"< 45 ms for 5,000-row analytical aggregations across all endpoints"
-6,Key Results & Metrics,Metric 3: Sentiment Alignment,Exact 55%/30%/15% match to HCLTech Dataset Generation Prompt
-6,Key Results & Metrics,Business Value,Cuts crisis detection time from 14 hours to <15 mins with 0 recurring licensing costs
-7,Challenges & Resolutions,Challenge 1: Rate Limiting,"Resolved using polite delays, randomized User-Agent rotation, and official API fallback adapters (Tweepy & PRAW)."
-7,Challenges & Resolutions,Challenge 2: Noisy Text Data,"Resolved via regex cleansing, UTF-8 normalization, and ISO 8601 UTC timestamp standardization."
+6,Key Results & Metrics,Metric 3: Correlation Index,Strong positive Pearson correlation (r = 0.8068) between likes and shares
+6,Key Results & Metrics,Business Value,Enables real-time brand mention tracking and PR risk identification with zero licensing costs
+7,Challenges & Resolutions,Challenge 1: Rate Limiting,"Resolved using polite delays, randomized User-Agent rotation, and simulated fallback adapters."
+7,Challenges & Resolutions,Challenge 2: Noisy Text Data,"Resolved via regex cleansing, UTF-8 normalization, and ISO 8601 date standardization."
 8,References,Reference 1,HCLTech Career Shaper Programme Industry Project Build Guide & Rubric (2025-26)
 8,References,Reference 2,"Loria, S. (2020). TextBlob: Simplified Text Processing with Python."
 8,References,Reference 3,"Digital Personal Data Protection (DPDP) Act 2023, Ministry of Law & Justice, India"

@@ -1,0 +1,11 @@
+Component,File_Path,Language,Description,GitHub_URL
+Repository Root,/,Full Stack,"HCLTech Project 71: Social Media Analytics Dashboard with Python Scraping",https://github.com/rishav1727/hcltech-project-71-social-media-analytics
+Python Scraper,scraper/scraper.py,Python,"Multi-platform scraping & NLP sentiment scoring engine",https://github.com/rishav1727/hcltech-project-71-social-media-analytics/blob/main/scraper/scraper.py
+EDA Script,scripts/eda_analysis.py,Python,"Exploratory Data Analysis script matching dataset.csv (5000 rows)",https://github.com/rishav1727/hcltech-project-71-social-media-analytics/blob/main/scripts/eda_analysis.py
+EDA Notebook,deliverables/eda_analysis.ipynb,Jupyter Notebook,"EDA visualizations & statistical summary",https://github.com/rishav1727/hcltech-project-71-social-media-analytics/blob/main/deliverables/eda_analysis.ipynb
+Backend Server,server/index.js,Node.js / Express,"Express REST API server and static frontend host",https://github.com/rishav1727/hcltech-project-71-social-media-analytics/blob/main/server/index.js
+Dashboard Routes,server/routes/dashboard.js,JavaScript,"Aggregated KPIs, platform stats, and chart telemetry endpoints",https://github.com/rishav1727/hcltech-project-71-social-media-analytics/blob/main/server/routes/dashboard.js
+Sentiment Routes,server/routes/sentiment.js,JavaScript,"Sentiment distribution and polarity analytics endpoints",https://github.com/rishav1727/hcltech-project-71-social-media-analytics/blob/main/server/routes/sentiment.js
+Frontend UI,public/index.html,HTML5,"Single-page analytics dashboard interface",https://github.com/rishav1727/hcltech-project-71-social-media-analytics/blob/main/public/index.html
+Frontend Charts,public/js/dashboard.js,JavaScript,"Chart.js v4.4 interactive visualizations",https://github.com/rishav1727/hcltech-project-71-social-media-analytics/blob/main/public/js/dashboard.js
+Source Archive,deliverables/Project_Code_Working_Prototype.zip,ZIP,"Complete runnable source code archive",https://github.com/rishav1727/hcltech-project-71-social-media-analytics/blob/main/deliverables/Project_Code_Working_Prototype.zip
