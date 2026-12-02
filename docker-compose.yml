@@ -1,0 +1,53 @@
+version: '3.8'
+
+services:
+  # MySQL Database Service (Defense Contract Store)
+  db:
+    image: mysql:8.0
+    container_name: contractcommand_db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-DefenseRoot@2026}
+      MYSQL_DATABASE: ${DB_NAME:-contractcommand}
+      MYSQL_USER: ${DB_USER:-contractadmin}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-ContractPass@2026}
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    command: --default-authentication-plugin=mysql_native_password --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      timeout: 10s
+      retries: 5
+      interval: 5s
+
+  # Django Backend & Static SPA Service
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: contractcommand_web
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      - DJANGO_DEBUG=False
+      - DJANGO_SECRET_KEY=${DJANGO_SECRET_KEY:-contractcommand-defense-secret-key-prod-2026}
+      - DJANGO_ALLOWED_HOSTS=*
+      - DB_ENGINE=django.db.backends.mysql
+      - DB_NAME=${DB_NAME:-contractcommand}
+      - DB_USER=${DB_USER:-contractadmin}
+      - DB_PASSWORD=${DB_PASSWORD:-ContractPass@2026}
+      - DB_HOST=db
+      - DB_PORT=3306
+    depends_on:
+      db:
+        condition: service_healthy
+    command: >
+      sh -c "python manage.py migrate &&
+             python manage.py seed_data &&
+             gunicorn contractcommand.wsgi:application --bind 0.0.0.0:8000 --workers 3"
+
+volumes:
+  mysql_data:

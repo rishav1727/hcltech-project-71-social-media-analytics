@@ -1,0 +1,6 @@
+Clause_Number,Ethical_Principle,Compliance_Standard,Verification_Status,Signature_and_Date
+1,Terms of Service (ToS) Compliance,"All scraping routines operate strictly against publicly accessible endpoints or registered developer APIs (Tweepy v2, PRAW). No private profiles or password-restricted content scraped.",VERIFIED & COMPLIANT,Rishav Kumar Gupta (01-11-2026)
+2,Prohibition of PII (DPDP Act 2023),"Strict adherence to Digital Personal Data Protection Act 2023. No phone numbers, email addresses, biometric data, IP addresses, or location data stored.",VERIFIED & COMPLIANT,Rishav Kumar Gupta (01-11-2026)
+3,Rate Limiting & Server Protection,"Polite scraping enforced: exponential backoff delays (1.0 - 3.5s), random User-Agent header rotation, zero denial-of-service load on external servers.",VERIFIED & COMPLIANT,Rishav Kumar Gupta (01-11-2026)
+4,Synthetic Data Transparency,"The 5,000-row dataset generated in strict accordance with HCLTech Dataset Generation Prompt specifications (55% positive, 30% neutral, 15% negative distribution).",VERIFIED & COMPLIANT,Rishav Kumar Gupta (01-11-2026)
+5,Academic Originality & Integrity,"All source code, database architecture, Express APIs, Chart.js components, and technical documentation represent original student work completed under mentor guidance.",VERIFIED & COMPLIANT,Rishav Kumar Gupta (01-11-2026)

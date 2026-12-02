@@ -1,0 +1,81 @@
+# GitLab CI/CD Pipeline for ContractCommand (Defense Contract & Procurement Management)
+image: python:3.11-slim
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  DJANGO_SETTINGS_MODULE: "contractcommand.settings"
+  DJANGO_DEBUG: "False"
+  DB_ENGINE: "django.db.backends.sqlite3"
+  DB_NAME: "test_db.sqlite3"
+
+cache:
+  paths:
+    - .cache/pip
+    - venv/
+
+stages:
+  - lint
+  - test
+  - build
+  - deploy
+
+before_script:
+  - python -V
+  - python -m venv venv
+  - . venv/bin/activate
+  - pip install --upgrade pip
+  - pip install -r requirements.txt
+
+# ─── Stage 1: Lint & Code Style ─────────────────────────────
+lint:flake8:
+  stage: lint
+  script:
+    - pip install flake8
+    - flake8 backend/ --max-line-length=120 --exclude=migrations
+
+# ─── Stage 2: Automated Tests ──────────────────────────────
+test:django:
+  stage: test
+  script:
+    - python backend/manage.py makemigrations
+    - python backend/manage.py migrate
+    - python backend/manage.py test apps.core
+  artifacts:
+    when: always
+    reports:
+      junit: report.xml
+
+# ─── Stage 3: Docker Build ─────────────────────────────────
+build:docker:
+  stage: build
+  image: docker:24.0.5
+  services:
+    - docker:24.0.5-dind
+  before_script:
+    - docker info
+  script:
+    - docker build -t $CI_REGISTRY_IMAGE:$CI_COMMIT_SHA .
+    - docker tag $CI_REGISTRY_IMAGE:$CI_COMMIT_SHA $CI_REGISTRY_IMAGE:latest
+  only:
+    - main
+    - tags
+
+# ─── Stage 4: Production Deployment ────────────────────────
+deploy:staging:
+  stage: deploy
+  environment:
+    name: staging
+  script:
+    - echo "Deploying to Staging Environment..."
+  only:
+    - main
+
+deploy:production:
+  stage: deploy
+  environment:
+    name: production
+  script:
+    - echo "Deploying to Production Defense Environment..."
+  when: manual
+  only:
+    - tags

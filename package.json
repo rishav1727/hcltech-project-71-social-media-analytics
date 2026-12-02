@@ -1,0 +1,34 @@
+{
+  "name": "06_social_media_analytics_dashboard_with_python_scrap",
+  "version": "1.0.0",
+  "description": "06_Social_Media_Analytics_Dashboard_with_Python_Scrap — Social Media Analytics Dashboard with Python Scraping",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "seed": "node server/seed.js",
+    "scrape": "python scraper/scraper.py --keyword AI --limit 50"
+  },
+  "keywords": [
+    "social-media-analytics",
+    "python-scraper",
+    "sentiment-analysis",
+    "nlp",
+    "dashboard",
+    "chartjs"
+  ],
+  "author": "Career Shaper / LMS Project",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "sql.js": "^1.11.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "nodemon": "^3.1.7"
+  }
+}

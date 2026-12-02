@@ -1,0 +1,5 @@
+HCLTech Career Shaper - Project 71 EDA Summary
+Total Records: 5000
+Platforms: {'Instagram': 1258, 'Reddit': 1260, 'Twitter': 1217, 'LinkedIn': 1265}
+Topics: {'Tech': 759, 'AI': 859, 'Cricket': 836, 'Politics': 839, 'Startup': 886, 'Finance': 821}
+Sentiment: Positive=2714, Neutral=1512, Negative=774

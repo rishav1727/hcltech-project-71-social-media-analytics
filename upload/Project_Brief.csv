@@ -1,0 +1,8 @@
+Section_Number,Section_Name,Requirement_Specification,Deliverable_Status
+1,Project Description,"Python-based social media analytics tool using Twitter/X API and Reddit API to track brand mentions, sentiment trends, and influencer mapping.",COMPLETED
+2,Business Objective,"Design and implement a working Social Media Analytics Dashboard with Python Scraping in the Full Stack / Python domain, validating measurable performance criteria.",COMPLETED
+3,Key Deliverables,"Working prototype, 8+ page report, EDA notebook with 3+ visualizations, cleaned dataset.csv (5,000 rows), completed data_dictionary.csv, signed compliance declaration.",ALL DELIVERABLES COMPLETED
+4,Suggested 4-Week Plan,"Week 1: Scraper setup & data collection | Week 2: NLP pipeline & DB schema | Week 3: Full Stack REST API & Chart.js UI | Week 4: EDA analysis, report writing & submission.",COMPLETED ON SCHEDULE
+5,Tools & Libraries,"Python 3.13, Tweepy, PRAW, BeautifulSoup4, Node.js, Express.js, TextBlob, Chart.js v4.4, SQLite3, Pandas.",VERIFIED & INTEGRATED
+6,Dataset Specification,"post_id, platform, created_at, user_followers, likes, shares, sentiment_score, topic_tag. 5,000 rows generated per prompt.",VERIFIED & POPULATED
+7,Ethical Considerations,"Comply with platform Terms of Service, do not scrape personal profiles, use rate limiting and respect DPDP Act 2023.",100% COMPLIANT

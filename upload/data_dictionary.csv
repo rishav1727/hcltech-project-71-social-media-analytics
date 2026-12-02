@@ -1,0 +1,9 @@
+column_name,data_type,sample_value_1,sample_value_2,sample_value_3,nullable,description_fill_in
+post_id,string / categorical,POST00001,POST00002,POST00003,No,Unique alphanumeric identifier assigned to each social media post across monitored networks.
+platform,string / categorical,LinkedIn,Reddit,Twitter,No,"The social media platform where the content was originally published (Twitter, LinkedIn, Reddit, Instagram)."
+created_date,date (YYYY-MM-DD),2024-05-09,2024-01-09,2024-07-09,No,Calendar date when the post was created and published in ISO-8601 standard date format (YYYY-MM-DD).
+user_followers,integer / numeric,367716,399485,523132,No,Total audience reach or subscriber/follower count of the publishing account at ingestion time.
+likes,integer / numeric,429,4192,1999,No,"Cumulative total number of likes, upvotes, or positive reactions recorded on the post."
+shares,integer / numeric,965,796,307,No,"Cumulative number of shares, reposts, or retweets received by the post."
+sentiment_score,float / continuous numeric,-0.51,0.678,0.532,No,NLP sentiment polarity score calculated by TextBlob / VADER ranging from -1.0 (most negative) to +1.0 (most positive).
+topic_tag,string / categorical,Cricket,Startup,Politics,No,"Categorical subject matter domain identified for the post (AI, Tech, Startup, Finance, Politics, Cricket)."

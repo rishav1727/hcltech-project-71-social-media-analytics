@@ -1,0 +1,21 @@
+# ContractCommand — Django Requirements
+# Defense Contract & Procurement Platform
+
+# Core Framework
+Django>=5.0,<6.0
+djangorestframework>=3.15,<4.0
+
+# Authentication
+djangorestframework-simplejwt>=5.3,<6.0
+
+# Database
+mysqlclient>=2.2,<3.0
+
+# CORS
+django-cors-headers>=4.3,<5.0
+
+# Environment
+python-dotenv>=1.0,<2.0
+
+# Production Server
+gunicorn>=22.0,<23.0
